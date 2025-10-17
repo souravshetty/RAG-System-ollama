@@ -1,0 +1,25 @@
+{
+  "name": "pdf-rag-chat-system",
+  "version": "2.0.0",
+  "description": "Enhanced RAG system for PDF document processing and interactive Q&A",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --inspect src/app.js"
+  },
+  "keywords": ["rag", "pdf", "chat", "ai", "langchain", "vector-store"],
+  "author": "Student Assignment",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@langchain/community": "^0.3.36",
+    "@langchain/ollama": "^0.3.36",
+    "langchain": "^0.3.36",
+    "pdf-parse": "^2.4.3",
+    "pdfjs-dist": "^4.0.379",
+    "readline-sync": "^1.4.10"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
